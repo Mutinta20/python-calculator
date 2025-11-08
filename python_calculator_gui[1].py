@@ -134,7 +134,7 @@ tk.Button(frame, text="+", width=5, command=lambda: calculate("+")).grid(row=0, 
 tk.Button(frame, text="-", width=5, command=lambda: calculate("-")).grid(row=0, column=1)
 tk.Button(frame, text="*", width=5, command=lambda: calculate("*")).grid(row=0, column=2)
 tk.Button(frame, text="/", width=5, command=lambda: calculate("/")).grid(row=0, column=3)
-tk.Button(frame, text="%", width=5, command=lambda: calculate("%")).grid(row=0, column=4)
+tk.Button(frame, text="%", width=5, command=lambda: calculate("%")).grid(row=1, column=2)
 
 tk.Button(frame, text="^", width=5, command=lambda: calculate("^")).grid(row=1, column=0)
 tk.Button(frame, text="√", width=5, command=lambda: calculate("√")).grid(row=1, column=1)
